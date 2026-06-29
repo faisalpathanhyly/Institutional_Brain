@@ -1,0 +1,17 @@
+{
+  "title": "Knowledge Asset Schema",
+  "type": "object",
+  "required": ["id", "title", "domain", "asset_type", "status", "owner"],
+  "properties": {
+    "id": { "type": "string" },
+    "title": { "type": "string" },
+    "domain": { "type": "string" },
+    "asset_type": { "type": "string" },
+    "status": { "type": "string" },
+    "owner": { "type": "string" },
+    "version": { "type": "string" },
+    "source": { "type": "string" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "related_assets": { "type": "array", "items": { "type": "string" } }
+  }
+}

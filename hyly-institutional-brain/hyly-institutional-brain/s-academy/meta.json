@@ -1,0 +1,14 @@
+{
+  "name": "S.Academy",
+  "description": "AI-backed learning platform that consumes knowledge from the Hyly Institutional Brain.",
+  "status": "mvp",
+  "active_domains": [
+    "multifamily-industry",
+    "client-intelligence",
+    "ai-intelligence"
+  ],
+  "scaffolded_domains": [
+    "partner-integrations",
+    "competitor-intelligence"
+  ]
+}
